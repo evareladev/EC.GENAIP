@@ -1,0 +1,6 @@
+A partir de este punto, utiliza el archivo de excel creado en la consulta anterior como única fuente. No vuelvas a leer las imágenes de las facturas. 
+
+1. Para cada fila de la hoja Facturas, construye el nombre AAAA-MM-DD_Emisor_Numero.png con los valores actuales de Fecha de emisión, Emisor y N.º de factura. El emisor va sin espacios ni símbolos (usa guiones). Si falta la fecha, el emisor o el número, o si la fecha no está en formato AAAA-MM-DD (ambigua), usa SIN-FECHA, SIN-EMISOR o SIN-NUMERO.
+2. Copia cada factura (columna Archivo original) a una subcarpeta llamada "Facturas_renombradas", con ese nombre. No muevas, renombres ni borres los originales. Si dos facturas generan el mismo nombre, no sobrescribas: añade _2, _3... y muesta un mensaje en la converación explicando la situación.
+3. Actualiza la columna Nombre sugerido del Excel con el nombre que usaste. No cambies ningún otro dato.
+4. Al terminar, dime en 3 líneas cuántos archivos copiaste y cuáles quedaron con SIN-FECHA, SIN-EMISOR o SIN-NUMERO.

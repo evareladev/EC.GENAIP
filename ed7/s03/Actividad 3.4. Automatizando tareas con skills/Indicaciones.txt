@@ -1,0 +1,18 @@
+Paso 1:
+-----------------------------------------------------------------------------
+
+Genera el Reporte ejecutivo mensual de reservas hoteleras de AGRISAL correspondiente a enero de 2025, siguiendo las instrucciones de "Consulta 3.4.1. Instrucciones.md". Usa el archivo de datos disponible en "\Datos mensuales\Reservas_Hoteles_2025_01_Enero.csv". La base es el reporte de diciembre de 2024 "Reporte_Reservas_AGRISAL_Diciembre_2024.docx" como referencia visual. Tambien esta disponible en la carpeta el logo de AGRISAL. Construye un documento word.
+
+
+
+Paso 2:
+-----------------------------------------------------------------------------
+
+Evalúa el reporte que acabas de generar usando la rúbrica de evaluación "Consulta 3.4.2. Rubrica_Evaluacion.md". Aplica la sección A a los datos de entrada y la sección B al documento Word. Recalcula las cifras con código, no de memoria. Construye en texto plano en esta conversación el informe de evaluación con evidencia por criterio y los ajustes que propones, sin aplicarlos todavía.
+
+
+
+Paso 3:
+-----------------------------------------------------------------------------
+
+Usa la skill skill-creator para crear una skill a partir de todo lo que hicimos en esta conversación, siguiendo las indicaciones de Consulta "3.4.3. Crear_Skill.md". Empaqueta las instrucciones (Consulta 3.4.1. Instrucciones.md), la rúbrica (Consulta 3.4.2. Rubrica_Evaluacion.md), el reporte de ejemplo y el logo. Genera la skill empaquetada para agregarla a mi cuenta.

@@ -1,0 +1,28 @@
+Quiero consolidar la información de las facturas disponibles en la carpeta "\Invoices" en un archivo de Excel.
+
+Indicaciones:
+1. Lee todas las facturas de la carpeta.
+2. Extrae de cada una: Archivo original, Emisor, Cliente, N.º de factura, Fecha de emisión, Fecha de vencimiento, Subtotal, Impuesto, Descuento, Total, Pagado y Saldo.
+3. Crea un archivo "Facturas_consolidado.xlsx" en esta carpeta, con 3 hojas:
+   - Facturas: una fila por factura, con las columnas anteriores más Nombre sugerido (formato AAAA-MM-DD_Emisor_Numero.png, con el emisor sin espacios ni símbolos; usa SIN-FECHA, SIN-EMISOR o SIN-NUMERO cuando falte el dato), Estado (OK o Revisar) y Observación. Aplica las marcas en rojo claro.
+   - Resumen: facturas procesadas, OK, a revisar, duplicados detectados, total facturado, total pagado y saldo total (con fórmulas de Excel), más una tabla por proveedor.
+   - Excepciones: registro de cada inconsistencia que detectaste al leer, con archivo, campo, valor impreso y detalle.
+
+Reglas:
+- Transcribe lo que dice la factura. No corrijas, no recalcules, no infieras información.
+- Si un dato no aparece, deja la celda vacía.
+- Si un campo contiene texto de plantilla sin completar (por ejemplo "Name of client"), trátalo como vacío.
+- Las etiquetas cambian entre facturas (Total, Amount Due, Grand Total, Balance Due...): identifica cada dato por su significado, no por su nombre.
+- N.º de factura: guárdalo como texto, conservando ceros y prefijos.
+- Fechas: formato AAAA-MM-DD. Si vienen con barra (12/10/2023): MM/DD/AAAA cuando la factura está en inglés y DD/MM/AAAA cuando está en español. Si vienen con punto (11.02.2030) o no puedes saber el formato con certeza, no asumas: copia el texto original y márcalo como ambiguo.
+- Fecha de vencimiento ausente: celda vacía, sin marca.
+- Total = el total impreso en la factura. Pagado = 0, salvo que la factura indique un pago (un depósito solicitado no es un pago). Saldo = el importe pendiente impreso; si no aparece, Total menos Pagado.
+
+Verificaciones:
+- Marca en rojo claro la celda afectada cuando detectes una inconsistencia y explica el motivo en la columna "Observación". Algunos ejemplos de inconsistencias son:
+	- Cantidad x precio distinto del monto de la línea.
+	- Suma de líneas distinta del subtotal.
+	- Subtotal + impuesto - descuento distinto del total, o impuesto que no corresponde a la tasa indicada.
+	- Datos obligatorios faltantes: emisor, cliente, N.º de factura o fecha de emisión.
+	- Fechas ambiguas.
+	- Duplicados: facturas con el mismo emisor, el mismo número y el mismo total. Si no hay ninguno, indícalo en la hoja Resumen.
